@@ -1,0 +1,68 @@
+body {
+    background-color: #2e204b;
+    color: #fff;
+    font-family: Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #3f2b68;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+input {
+    width: 70%; /* Ajustado para dar espaço ao botão */
+    padding: 8px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 16px;
+    background-color: #563d91;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-left: 5px; /* Adicionado espaço entre o input e o botão */
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+    background-color: #66428f;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Alinha o texto e os botões verticalmente */
+}
+
+li:hover {
+    background-color: #7e51b3;
+}
+
+li span {
+    flex-grow: 1; /* Faz o texto ocupar o espaço disponível */
+    margin-right: 10px;
+}
+
+.editButton, .deleteButton {
+    background-color: #7e51b3;
+    margin-top: 0; /* Remove a margem superior dos botões dentro da lista */
+}
